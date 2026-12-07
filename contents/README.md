@@ -45,7 +45,7 @@
 | CHAT-12 | [朝または夕方のプロンプトを定型化する](01-copilot-chat/CHAT-12_朝または夕方のプロンプトを定型化する.md) | Copilot Chat | 約 10 分 | Copilot Chat（Work） | 自分の業務データ |
 | CHAT-13 | [1日の終わりをCopilotで締める](01-copilot-chat/CHAT-13_1日の終わりをCopilotで締める.md) | Copilot Chat | 約 5 分 | Copilot Chat（Work） | 自分の業務データ |
 | CHAT-14 | [プロジェクトの状況を横断的に把握する](01-copilot-chat/CHAT-14_プロジェクトの状況を横断的に把握する.md) | Copilot Chat | 約 10 分 | Copilot Chat（Work） | 自分の業務データ |
-| CHAT-15 | [Copilot自分の使い方からユースケースを作る](01-copilot-chat/CHAT-15_Copilot自分の使い方からユースケースを作る.md) | Copilot Chat | 約 10 分 | Copilot Chat（Work） | 自分の業務データ |
+| CHAT-15 | [自分の仕事から繰り返し使いたいプロンプトを見つける](01-copilot-chat/CHAT-15_自分の仕事から繰り返し使いたいプロンプトを見つける.md) | Copilot Chat | 約 10 分 | Copilot Chat（Work） | 自分の業務データ |
 | CHAT-16 | [複数資料を比較する](01-copilot-chat/CHAT-16_複数資料を比較する.md) | Copilot Chat | 約 10 分 | Copilot Chat（Work） | 自分の業務データ |
 | CHAT-17 | [自分専用の「鉄板プロンプト」を作る](01-copilot-chat/CHAT-17_自分専用の「鉄板プロンプト」を作る.md) | Copilot Chat | 約 20 分 | Copilot Chat（Work）／ Prompt Gallery | 自分の業務データ |
 | CHAT-18 | [既存資料を要約する](01-copilot-chat/CHAT-18_既存資料を要約する.md) | Copilot Chat | 約 10 分 | Copilot Chat（Work）／ Word の Copilot | 自分の業務データ |

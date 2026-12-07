@@ -306,13 +306,13 @@ description: 30 日間で「自分の仕事」に Copilot を溶かし込む体�
   <a class="c30-door w4 is-key" href="../../contents/07-agent-builder/AGB-01_%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E6%A5%AD%E5%8B%99%E3%82%92%E6%B4%97%E3%81%84%E5%87%BA%E3%81%97%E3%81%A61%E4%BB%B6%E3%81%AB%E7%B5%9E%E3%82%8B.html">
     <span class="c30-num"><b>30</b><span>DOOR</span></span>
     <span class="c30-title">繰り返し業務を洗い出して1件に絞る</span>
-    <span class="c30-subtitle">「私の定番」を決める</span>
+    <span class="c30-subtitle">AGB-02 で作るエージェントの題材を選ぶ</span>
     <span class="c30-meta">約 15 分</span>
   </a>
-  <a class="c30-door w4" href="../../contents/01-copilot-chat/CHAT-15_Copilot%E8%87%AA%E5%88%86%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%8B%E3%82%89%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%92%E4%BD%9C%E3%82%8B.html">
+  <a class="c30-door w4" href="../../contents/01-copilot-chat/CHAT-15_自分の仕事から繰り返し使いたいプロンプトを見つける.html">
     <span class="c30-num"><b>31</b><span>DOOR</span></span>
-    <span class="c30-title">Copilot自分の使い方からユースケースを作る</span>
-    <span class="c30-subtitle">任せる範囲と、自分で判断する範囲を分ける</span>
+    <span class="c30-title">自分の仕事から繰り返し使いたいプロンプトを見つける</span>
+    <span class="c30-subtitle">CHAT-17 で仕上げるネタを選ぶ</span>
     <span class="c30-meta">約 10 分</span>
   </a>
 </div>
